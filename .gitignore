@@ -1,0 +1,39 @@
+# ---- Secrets (NEVER commit) ----
+.env
+*.env
+!*.env.example
+*.key
+*.pem
+secrets/
+
+# ---- C++ / CMake ----
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+out/
+
+# ---- Python / ML ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ckpt
+*.pt
+*.onnx
+*.tflite
+
+# ---- Android ----
+field-notes/.gradle/
+field-notes/build/
+field-notes/app/build/
+field-notes/local.properties
+*.apk
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json

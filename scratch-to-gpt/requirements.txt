@@ -1,0 +1,6 @@
+numpy
+matplotlib
+jupyterlab
+# M6+ : install the CPU build locally; use Colab GPU for M7-M8
+torch
+torchvision
